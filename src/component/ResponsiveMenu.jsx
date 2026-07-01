@@ -1,6 +1,6 @@
 import React from 'react'
 import { User } from "lucide-react";
-import { NavBarMenu } from './Navbar';
+import { NavbarMenu } from './Navbar';
 import { Link } from 'react-router-dom';
 
 
@@ -20,7 +20,7 @@ const ResponsiveMenu = ({showMenu,setShowMenu}) => {
     </div>
     <nav className='mt-12'>
         <ul className='space-y-4 text-sm text-black flex flex-col '>
-            {NavBarMenu.map((item,index)=>(
+            {NavbarMenu.map((item,index)=>(
                 <li key={index} onClick={()=>setShowMenu(flase)}>
                     <Link to={item.link} className='inline-block text-base font-semibold py-2 px-3 uppercase'>
                     

@@ -7,7 +7,7 @@ import {Menu } from "lucide-react";
 import {X } from "lucide-react";
 import ResponsiveMenu from './ResponsiveMenu';
 
- export const  NavBarMenu = [
+ export const  NavbarMenu = [
     {
         id: 1,
         title: "Home",
@@ -59,7 +59,7 @@ const Navbar = () => {
                     <ul className='flex items-center gap-4 relative z-40'>
 
                         {
-                            NavBarMenu.map((item, index) => (
+                            NavbarMenu.map((item, index) => (
                                 <li key={index}>
                                     <Link to={item.link} className="inline-block text-base font-bold py-2 px-3 uppercase">
                                         {item.title}</Link>

@@ -69,6 +69,7 @@ const Hero = () => {
 
   const handleActiveData = (data) => {
     setActiveData(data);
+    console.log(data)
   }
   return (
     <>
